@@ -1,6 +1,4 @@
-# UAntwerp-developed modules
-
-## Buildtools
+# Buildtools
 
 This module bundles a number of useful tools for building software. We update it everytime a new build set / foss/Intel toolchain is started and name it <year>[a|b] in analogy to the toolchains being installed. This ensures sufficiently frequent updates of the build tools while avoiding having too many modules that are only useful to a limited number of users.
 
